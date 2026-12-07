@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: stg_loans
+    columns:
+      - name: loan_id
+        tests: [unique, not_null]
+      - name: outstanding_vnd
+        tests: [not_null]
+      - name: dpd
+        tests: [not_null]
+  - name: mart_portfolio
+    columns:
+      - name: segment
+        tests: [unique, not_null]

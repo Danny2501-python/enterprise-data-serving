@@ -1,0 +1,11 @@
+.env
+*.duckdb*
+__pycache__/
+.venv/
+target/
+logs/
+seeds/loans.csv
+output/
+*.sqlite
+*.pem
+*.key

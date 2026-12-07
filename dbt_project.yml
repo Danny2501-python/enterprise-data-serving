@@ -1,0 +1,9 @@
+name: enterprise_serving
+version: '1.0.0'
+config-version: 2
+profile: enterprise_serving
+model-paths: ['models']
+seed-paths: ['seeds']
+models:
+  enterprise_serving:
+    +materialized: table

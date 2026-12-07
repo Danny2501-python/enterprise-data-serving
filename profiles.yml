@@ -1,0 +1,7 @@
+enterprise_serving:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: portfolio.duckdb
+      threads: 2
