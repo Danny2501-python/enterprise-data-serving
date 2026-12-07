@@ -15,6 +15,17 @@
 
 </div>
 
+## Portfolio Edition / Historical customer dimensions
+
+The independent [warehouse example](warehouse.py) implements SCD Type 2 with half-open validity intervals, idempotent event replay, late-arriving events and rollback on conflicting events.
+
+```sh
+python warehouse.py
+python -m unittest -v
+```
+
+Local review candidate: six unit tests passed. The historical dimension example is separate from the lending snapshot marts.
+
 ## 01 / Analytics overview
 
 A synthetic banking portfolio with deterministic loan generation, SQL transformations, risk metrics and reconciliation. All records are invented.
