@@ -1,6 +1,11 @@
 <div align="center">
 
-<img src="assets/cover-3d.svg" alt="Isometric Data Serving portfolio cover" width="100%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/project-cover-static.svg">
+  <img src="assets/project-cover-motion.svg" alt="Data Serving — animated isometric data platform scene" width="100%">
+</picture>
+
+[View full animated cover](assets/project-cover-motion.svg?raw=true)
 
 ![Python](https://img.shields.io/badge/Python-7c3aed?style=for-the-badge) ![dbt](https://img.shields.io/badge/dbt-7c3aed?style=for-the-badge) ![DuckDB](https://img.shields.io/badge/DuckDB-7c3aed?style=for-the-badge) ![SQLite](https://img.shields.io/badge/SQLite-7c3aed?style=for-the-badge) ![SQL](https://img.shields.io/badge/SQL-7c3aed?style=for-the-badge)
 
